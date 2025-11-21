@@ -1,34 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+//Took help from claude sonnet 4 for creating attributes here 
 
-## Getting Started
+  <!-- const { seo, heroImage, title } = article.attributes;
+  
+  return {
+    title: seo.metaTitle,
+    description: seo.metaDescription,
+    openGraph: {
+      title: seo.metaTitle,
+      description: seo.metaDescription,
+      images: [heroImage.data.attributes.url],
+    },
+  };
+} -->
 
-First, run the development server:
+
+//Took help from claude sonnet 4 for finding  priority={true}
+
+//Took help from sonnet 4 for writing the below setup process
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js 20+ (required for Next.js 16)
+- npm or yarn package manager
+
+### Setup Instructions
+
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd for2070Health
+   ```
+
+2. **Install Node.js 20+ (if not already installed)**
+   ```bash
+   # Using nvm (recommended)
+   nvm install 20
+   nvm use 20
+   
+   # Verify version
+   node --version  # Should show v20.x.x
+   ```
+
+3. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+4. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+
+5. **Access the application**
+   - Local: http://localhost:3000 (or next available port)
+
+### Available Scripts
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run dev      # Start development server
+npm run build    # Build for production
+npm run start    # Start production server
+npm run lint     # Run ESLint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Troubleshooting
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**Port 3000 in use:**
+- Next.js will automatically use the next available port (3001, 3002, etc.)
 
-## Learn More
+**Node.js version issues:**
+```bash
+# Switch to correct Node.js version
+nvm use 20
+# Clear npm cache if needed
+npm cache clean --force
+```
 
-To learn more about Next.js, take a look at the following resources:
+**Build errors:**
+```bash
+# Clear Next.js cache
+rm -rf .next
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
